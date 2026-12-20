@@ -1,6 +1,9 @@
 # WS3SPN
 Wicked Sick 3SPN made to work with UTComp, originally based on [3SPNvSoL 3.18](https://github.com/zenakuten/3SPNvSoL) 
 
+V36
+- bump version to v36
+
 V35
 - see WSUTComp changes
 
